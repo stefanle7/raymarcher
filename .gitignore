@@ -1,0 +1,7 @@
+/target
+.DS_Store
+# zoom frames for the video (hundreds of MB) and the video itself
+/output/video/
+*.mp4
+# written by cargo test
+/output/test_film_quadrants.png

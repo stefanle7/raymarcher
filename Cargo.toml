@@ -1,0 +1,13 @@
+[package]
+name = "renderer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glam = "0.33"
+# png to save the render, jpeg to read earth-map.jpg
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+# random star positions
+rand = "0.9"
+# final project: render image rows on every CPU core
+rayon = "1.10"
